@@ -6,9 +6,13 @@ Exercise 1 – Repeated Number Pattern
 Write a program to print:
 
 1
+
 22
+
 333
+
 4444
+
 55555
 
 
